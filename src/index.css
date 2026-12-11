@@ -1,0 +1,522 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", "SFMono-Regular", Consolas, monospace;
+}
+
+:root {
+  color-scheme: dark;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #090b0e;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* { box-sizing: border-box; }
+html { min-width: 320px; scroll-behavior: smooth; background: #090b0e; }
+body { min-width: 320px; min-height: 100vh; margin: 0; background: #090b0e; }
+button, input, select { font: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; opacity: .35; }
+a { text-decoration: none; }
+::selection { background: rgba(231, 189, 88, .25); color: #fff; }
+
+@layer components {
+  .icon-button {
+    display: inline-grid;
+    width: 36px;
+    height: 36px;
+    place-items: center;
+    border: 1px solid rgba(255,255,255,.09);
+    border-radius: 10px;
+    background: rgba(255,255,255,.025);
+    color: #aab2bd;
+    transition: background .15s ease, color .15s ease, border-color .15s ease;
+  }
+  .icon-button:hover { color: #fff; border-color: rgba(231,189,88,.25); background: rgba(255,255,255,.06); }
+  .action-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border: 1px solid rgba(231,189,88,.25);
+    border-radius: 10px;
+    background: rgba(231,189,88,.08);
+    padding: 10px 13px;
+    color: #e7c66f;
+    font-size: 11px;
+    font-weight: 650;
+    transition: background .15s ease;
+  }
+  .action-button:hover { background: rgba(231,189,88,.15); }
+  .control-input, .control-select {
+    min-height: 38px;
+    border: 1px solid rgba(255,255,255,.09);
+    border-radius: 9px;
+    background-color: #0b0f13;
+    padding: 8px 11px;
+    color: #d8dee6;
+    font-size: 11px;
+    outline: none;
+  }
+  .control-input::placeholder { color: #5f6975; }
+  .control-input:focus, .control-select:focus { border-color: rgba(231,189,88,.5); box-shadow: 0 0 0 3px rgba(231,189,88,.07); }
+  .control-select { appearance: auto; }
+  .control-select option { background: #11151a; color: #d8dee6; }
+  .chart-tool {
+    display: inline-flex;
+    min-height: 31px;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    border: 1px solid rgba(255,255,255,.08);
+    border-radius: 8px;
+    background: #0b0e12;
+    padding: 0 9px;
+    color: #929ba7;
+    font-size: 10px;
+    transition: color .15s ease, border-color .15s ease, background .15s ease;
+  }
+  .chart-tool:hover, .chart-tool-active { border-color: rgba(231,189,88,.35); background: rgba(231,189,88,.07); color: #e8c66c; }
+  .data-table { width: 100%; border-collapse: separate; border-spacing: 0; text-align: left; font-size: 11px; }
+  .data-table th { border-bottom: 1px solid rgba(255,255,255,.08); padding: 12px 13px; color: #737e8a; font-size: 9px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; white-space: nowrap; }
+  .data-table td { border-bottom: 1px solid rgba(255,255,255,.045); padding: 13px; color: #9ca6b2; vertical-align: middle; }
+  .data-table tbody tr:hover td { background: rgba(255,255,255,.018); }
+  .data-table tbody tr:last-child td { border-bottom: 0; }
+  .status-chip { display: inline-flex; align-items: center; white-space: nowrap; border-radius: 6px; padding: 4px 7px; font-size: 9px; font-weight: 700; }
+  .status-positive { border: 1px solid rgba(86,201,162,.19); background: rgba(86,201,162,.09); color: #69d9b3; }
+  .status-negative { border: 1px solid rgba(238,119,125,.19); background: rgba(238,119,125,.09); color: #f08c91; }
+  .status-neutral { border: 1px solid rgba(120,174,245,.18); background: rgba(120,174,245,.08); color: #8abafb; }
+  .status-muted { border: 1px solid rgba(255,255,255,.09); background: rgba(255,255,255,.04); color: #929ba7; }
+  .page-button { border: 1px solid rgba(255,255,255,.09); border-radius: 8px; background: #0b0e12; padding: 8px 11px; color: #b3bdc8; font-size: 10px; }
+  .page-button:hover:not(:disabled) { border-color: rgba(231,189,88,.3); color: #f0d27d; }
+}
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: #090b0e; }
+::-webkit-scrollbar-thumb { border: 2px solid #090b0e; border-radius: 99px; background: #343a43; }
+::-webkit-scrollbar-thumb:hover { background: #555e6a; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+
+/* =====================================
+   GOLDVISION TRADING TERMINAL
+===================================== */
+
+.terminal-app {
+  background-image:
+    radial-gradient(
+      ellipse at 70% -10%,
+      rgba(177, 137, 49, .055),
+      transparent 36%
+    );
+}
+
+.terminal-main {
+  position: relative;
+  isolation: isolate;
+}
+
+.terminal-main::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+  content: "";
+  opacity: .18;
+
+  background-image:
+    linear-gradient(
+      rgba(255,255,255,.018) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(255,255,255,.018) 1px,
+      transparent 1px
+    );
+
+  background-size: 72px 72px;
+
+  mask-image: linear-gradient(
+    to bottom,
+    black,
+    transparent 72%
+  );
+}
+
+.market-ticker {
+  scrollbar-width: none;
+}
+
+.market-ticker::-webkit-scrollbar {
+  display: none;
+}
+
+.quote-terminal {
+  box-shadow: 0 18px 50px rgba(0,0,0,.16);
+}
+
+.terminal-panel {
+  box-shadow: 0 10px 32px rgba(0,0,0,.11);
+}
+
+.terminal-metric {
+  box-shadow: 0 8px 28px rgba(0,0,0,.10);
+}
+
+.terminal-page-header {
+  min-height: 82px;
+}
+
+
+/* =====================================
+   HOME PAGE
+===================================== */
+
+.home-shell {
+  background-image:
+    radial-gradient(
+      ellipse at 50% 0%,
+      rgba(180, 139, 48, .06),
+      transparent 44%
+    );
+}
+
+.hero-grid::after {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 640px;
+  pointer-events: none;
+  content: "";
+  opacity: .14;
+
+  background-image:
+    linear-gradient(
+      rgba(255,255,255,.028) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(255,255,255,.028) 1px,
+      transparent 1px
+    );
+
+  background-size: 72px 72px;
+
+  mask-image: linear-gradient(
+    to bottom,
+    black,
+    transparent 84%
+  );
+}
+
+.gold-gradient-text {
+  background: linear-gradient(
+    105deg,
+    #f3dc9c 5%,
+    #d8b256 54%,
+    #92702b 100%
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.terminal-preview-glow {
+  position: absolute;
+  inset: 8% 4%;
+  border-radius: 32px;
+  background: rgba(216, 180, 92, .11);
+  filter: blur(65px);
+  animation: glow-breathe 6.5s ease-in-out infinite;
+  will-change: opacity, transform;
+}
+
+.terminal-window {
+  transform: perspective(1300px)
+    rotateY(-2deg)
+    rotateX(1deg);
+  transition: transform .55s cubic-bezier(.2,.7,.2,1);
+}
+
+.terminal-window:hover {
+  transform: perspective(1300px)
+    rotateY(-1deg)
+    rotateX(.5deg)
+    translateY(-4px);
+}
+
+.cta-terminal {
+  box-shadow: 0 22px 75px rgba(0,0,0,.18);
+}
+
+/* Cursor-follow radial glow — muncul saat pointer bergerak di hero. */
+.hero-cursor-glow {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    360px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(231, 189, 88, .18),
+    rgba(231, 189, 88, 0) 60%
+  );
+  opacity: 0;
+  transition: opacity .35s ease;
+  mix-blend-mode: screen;
+  will-change: opacity;
+}
+
+.hero-cursor-glow.is-active {
+  opacity: 1;
+}
+
+/* Parallax orb yang bergerak mengikuti scroll position. */
+.parallax-orb {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(80px);
+  pointer-events: none;
+  will-change: transform;
+}
+
+.parallax-orb-a {
+  width: 460px;
+  height: 460px;
+  left: -120px;
+  top: 80px;
+  background: rgba(180, 139, 48, .12);
+}
+
+.parallax-orb-b {
+  width: 380px;
+  height: 380px;
+  right: -80px;
+  top: 380px;
+  background: rgba(78, 132, 184, .09);
+}
+
+.parallax-orb-c {
+  width: 520px;
+  height: 520px;
+  left: 38%;
+  top: 980px;
+  background: rgba(216, 180, 92, .07);
+}
+
+/* Animated gold dot di pojok kiri hero (cursor indicator). */
+.cursor-dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  border: 1px solid rgba(231, 189, 88, .35);
+  background: rgba(231, 189, 88, .12);
+  pointer-events: none;
+  z-index: 60;
+  transform: translate3d(-50%, -50%, 0);
+  transition: width .25s ease, height .25s ease, background .25s ease;
+  will-change: transform;
+}
+
+.cursor-dot.is-hover {
+  width: 28px;
+  height: 28px;
+  background: rgba(231, 189, 88, .22);
+}
+
+@media (max-width: 768px) {
+  .cursor-dot { display: none; }
+}
+
+/* Stat counter hero: animasi angka naik halus. */
+.stat-number {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hero chart line draw animation. */
+@keyframes hero-line-draw {
+  from { stroke-dashoffset: var(--hero-line-length, 1200); }
+  to   { stroke-dashoffset: 0; }
+}
+
+.hero-line-animated {
+  stroke-dasharray: var(--hero-line-length, 1200);
+  stroke-dashoffset: var(--hero-line-length, 1200);
+  animation: hero-line-draw 1.8s cubic-bezier(.22,.7,.2,1) .25s forwards;
+}
+
+@keyframes hero-area-fade {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.hero-area-animated {
+  opacity: 0;
+  animation: hero-area-fade 1.2s ease .8s forwards;
+}
+
+@keyframes hero-dot-pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: .85;
+  }
+  50% {
+    transform: scale(1.6);
+    opacity: .35;
+  }
+}
+
+.hero-endpoint {
+  transform-origin: center;
+  animation: hero-dot-pulse 2.4s ease-in-out 1.8s infinite;
+}
+
+@keyframes glow-breathe {
+  0%, 100% {
+    opacity: .9;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+}
+
+/* Subtle ticker shimmer untuk headline baris kedua. */
+@keyframes shimmer-sweep {
+  0%   { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.gold-gradient-text {
+  background-size: 200% 100%;
+  animation: shimmer-sweep 9s linear infinite;
+}
+
+/* Hover halo untuk feature cards. */
+.feature-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.feature-card::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(
+    140deg,
+    rgba(231, 189, 88, .35),
+    rgba(231, 189, 88, 0) 38%,
+    rgba(231, 189, 88, .15) 100%
+  );
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity .35s ease;
+  pointer-events: none;
+}
+
+.feature-card:hover::before {
+  opacity: 1;
+}
+
+
+/* =====================================
+   SCROLL REVEAL ANIMATION
+===================================== */
+
+.scroll-reveal {
+  opacity: 0;
+
+  transform: translate3d(0, 22px, 0);
+
+  transition:
+    opacity .62s cubic-bezier(.2,.7,.2,1),
+    transform .62s cubic-bezier(.2,.7,.2,1);
+
+  transition-delay: var(--reveal-delay, 0ms);
+
+  will-change: opacity, transform;
+}
+
+.scroll-reveal.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+  will-change: auto;
+}
+
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 640px) {
+  .terminal-window {
+    transform: none;
+  }
+
+  .terminal-main::before {
+    background-size: 56px 56px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-reveal,
+  .scroll-reveal.is-visible {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    will-change: auto !important;
+  }
+
+  .terminal-window {
+    transform: none;
+  }
+
+  .terminal-window:hover {
+    transform: none;
+  }
+
+  .terminal-preview-glow,
+  .gold-gradient-text,
+  .hero-endpoint {
+    animation: none !important;
+  }
+
+  .hero-line-animated {
+    stroke-dasharray: none;
+    stroke-dashoffset: 0;
+    animation: none !important;
+  }
+
+  .hero-area-animated {
+    opacity: 1;
+    animation: none !important;
+  }
+
+  .feature-card::before {
+    opacity: 0;
+    transition: none !important;
+  }
+
+  .parallax-orb {
+    transform: none !important;
+  }
+
+  .cursor-dot {
+    display: none;
+  }
+}

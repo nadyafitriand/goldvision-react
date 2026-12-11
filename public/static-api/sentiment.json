@@ -1,0 +1,2543 @@
+{
+  "data_status": "ready",
+  "summary": {
+    "total": 4079,
+    "counts": {
+      "positive": 898,
+      "neutral": 1525,
+      "negative": 1656
+    },
+    "percent": {
+      "positive": 22.02,
+      "neutral": 37.39,
+      "negative": 40.6
+    }
+  },
+  "window_30_hari": {
+    "jendela_hari": 30,
+    "tanggal_acuan": "2026-11-06",
+    "mulai": "2026-10-07",
+    "selesai": "2026-11-05",
+    "total": 275,
+    "counts": {
+      "positive": 148,
+      "neutral": 24,
+      "negative": 103
+    },
+    "percent": {
+      "positive": 53.8,
+      "neutral": 8.7,
+      "negative": 37.5
+    },
+    "data_terakhir": "2026-10-11"
+  },
+  "periode": "2022-01-13 s.d. 2026-12-10",
+  "unclassified": 6,
+  "live_count": 3114,
+  "finbert": "belum dicoba",
+  "trend": [
+    {
+      "date": "2022-01-13",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0
+    },
+    {
+      "date": "2022-01-24",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-01-26",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0
+    },
+    {
+      "date": "2022-01-27",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-02-02",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2022-02-04",
+      "positive": 3,
+      "neutral": 1,
+      "negative": 3
+    },
+    {
+      "date": "2022-02-07",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2022-02-08",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 1
+    },
+    {
+      "date": "2022-02-17",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-03-04",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2022-03-06",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-03-09",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0
+    },
+    {
+      "date": "2022-03-10",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-03-11",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-03-25",
+      "positive": 0,
+      "neutral": 2,
+      "negative": 0
+    },
+    {
+      "date": "2022-03-28",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-04-01",
+      "positive": 2,
+      "neutral": 0,
+      "negative": 2
+    },
+    {
+      "date": "2022-04-27",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-04-28",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-04-29",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-05-06",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-05-12",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-05-23",
+      "positive": 0,
+      "neutral": 2,
+      "negative": 0
+    },
+    {
+      "date": "2022-05-24",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0
+    },
+    {
+      "date": "2022-05-31",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-06-01",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 1
+    },
+    {
+      "date": "2022-06-02",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2022-06-03",
+      "positive": 3,
+      "neutral": 1,
+      "negative": 1
+    },
+    {
+      "date": "2022-06-15",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2022-06-16",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2022-06-17",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-06-21",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-07-07",
+      "positive": 0,
+      "neutral": 2,
+      "negative": 0
+    },
+    {
+      "date": "2022-07-08",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 2
+    },
+    {
+      "date": "2022-07-14",
+      "positive": 1,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-07-18",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2022-08-01",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-08-04",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2022-08-05",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0
+    },
+    {
+      "date": "2022-08-07",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0
+    },
+    {
+      "date": "2022-08-08",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 2
+    },
+    {
+      "date": "2022-08-09",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 2
+    },
+    {
+      "date": "2022-08-10",
+      "positive": 0,
+      "neutral": 2,
+      "negative": 4
+    },
+    {
+      "date": "2022-08-11",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-08-12",
+      "positive": 0,
+      "neutral": 2,
+      "negative": 0
+    },
+    {
+      "date": "2022-08-15",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-08-16",
+      "positive": 0,
+      "neutral": 2,
+      "negative": 2
+    },
+    {
+      "date": "2022-08-17",
+      "positive": 0,
+      "neutral": 4,
+      "negative": 0
+    },
+    {
+      "date": "2022-08-18",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-08-22",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0
+    },
+    {
+      "date": "2022-08-23",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-08-24",
+      "positive": 0,
+      "neutral": 2,
+      "negative": 0
+    },
+    {
+      "date": "2022-08-26",
+      "positive": 2,
+      "neutral": 0,
+      "negative": 3
+    },
+    {
+      "date": "2022-08-27",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-08-29",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2022-08-30",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0
+    },
+    {
+      "date": "2022-08-31",
+      "positive": 0,
+      "neutral": 2,
+      "negative": 1
+    },
+    {
+      "date": "2022-09-01",
+      "positive": 2,
+      "neutral": 0,
+      "negative": 0
+    },
+    {
+      "date": "2022-09-02",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 1
+    },
+    {
+      "date": "2022-09-06",
+      "positive": 0,
+      "neutral": 2,
+      "negative": 2
+    },
+    {
+      "date": "2022-09-07",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 2
+    },
+    {
+      "date": "2022-09-08",
+      "positive": 2,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-09-13",
+      "positive": 3,
+      "neutral": 3,
+      "negative": 3
+    },
+    {
+      "date": "2022-09-14",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2022-09-17",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-09-19",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2022-09-21",
+      "positive": 7,
+      "neutral": 6,
+      "negative": 0
+    },
+    {
+      "date": "2022-09-22",
+      "positive": 1,
+      "neutral": 1,
+      "negative": 1
+    },
+    {
+      "date": "2022-09-23",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-09-24",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-09-26",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2022-09-28",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-10-05",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-10-07",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 3
+    },
+    {
+      "date": "2022-10-11",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0
+    },
+    {
+      "date": "2022-10-13",
+      "positive": 2,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-10-14",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2022-10-19",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-10-21",
+      "positive": 1,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-10-24",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-10-26",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2022-10-27",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-10-28",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-10-31",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-11-01",
+      "positive": 1,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-11-02",
+      "positive": 3,
+      "neutral": 7,
+      "negative": 4
+    },
+    {
+      "date": "2022-11-04",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2022-11-07",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0
+    },
+    {
+      "date": "2022-11-08",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-11-09",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0
+    },
+    {
+      "date": "2022-11-10",
+      "positive": 1,
+      "neutral": 1,
+      "negative": 2
+    },
+    {
+      "date": "2022-11-14",
+      "positive": 0,
+      "neutral": 2,
+      "negative": 0
+    },
+    {
+      "date": "2022-11-15",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0
+    },
+    {
+      "date": "2022-11-16",
+      "positive": 1,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-11-21",
+      "positive": 0,
+      "neutral": 4,
+      "negative": 0
+    },
+    {
+      "date": "2022-11-22",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 1
+    },
+    {
+      "date": "2022-11-28",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 2
+    },
+    {
+      "date": "2022-11-29",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-11-30",
+      "positive": 1,
+      "neutral": 2,
+      "negative": 0
+    },
+    {
+      "date": "2022-12-02",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2022-12-12",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 1
+    },
+    {
+      "date": "2022-12-13",
+      "positive": 1,
+      "neutral": 2,
+      "negative": 2
+    },
+    {
+      "date": "2022-12-14",
+      "positive": 4,
+      "neutral": 2,
+      "negative": 5
+    },
+    {
+      "date": "2022-12-19",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2022-12-20",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-12-22",
+      "positive": 0,
+      "neutral": 3,
+      "negative": 0
+    },
+    {
+      "date": "2022-12-23",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-12-26",
+      "positive": 0,
+      "neutral": 2,
+      "negative": 0
+    },
+    {
+      "date": "2022-12-27",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-12-28",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2022-12-30",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2023-01-01",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-01-04",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-01-06",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-01-09",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-01-24",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-01-31",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-02-01",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-02-03",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 2
+    },
+    {
+      "date": "2023-02-07",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-03-17",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-03-22",
+      "positive": 0,
+      "neutral": 3,
+      "negative": 0
+    },
+    {
+      "date": "2023-03-23",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-03-29",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0
+    },
+    {
+      "date": "2023-04-07",
+      "positive": 3,
+      "neutral": 0,
+      "negative": 2
+    },
+    {
+      "date": "2023-05-04",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-05-05",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2023-05-08",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-05-10",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 1
+    },
+    {
+      "date": "2023-05-12",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0
+    },
+    {
+      "date": "2023-05-23",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-05-30",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-05-31",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-06-02",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 2
+    },
+    {
+      "date": "2023-06-03",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-06-13",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 2
+    },
+    {
+      "date": "2023-06-20",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2023-06-21",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-06-23",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-07-02",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2023-07-03",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 1
+    },
+    {
+      "date": "2023-07-06",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 2
+    },
+    {
+      "date": "2023-07-07",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 2
+    },
+    {
+      "date": "2023-07-10",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 1
+    },
+    {
+      "date": "2023-07-12",
+      "positive": 3,
+      "neutral": 0,
+      "negative": 3
+    },
+    {
+      "date": "2023-07-13",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 2
+    },
+    {
+      "date": "2023-07-14",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-07-25",
+      "positive": 1,
+      "neutral": 2,
+      "negative": 0
+    },
+    {
+      "date": "2023-07-26",
+      "positive": 9,
+      "neutral": 9,
+      "negative": 1
+    },
+    {
+      "date": "2023-07-27",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0
+    },
+    {
+      "date": "2023-08-03",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0
+    },
+    {
+      "date": "2023-08-04",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2023-08-07",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0
+    },
+    {
+      "date": "2023-08-08",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-08-09",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 1
+    },
+    {
+      "date": "2023-08-10",
+      "positive": 5,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2023-08-11",
+      "positive": 0,
+      "neutral": 2,
+      "negative": 0
+    },
+    {
+      "date": "2023-08-14",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2023-08-15",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-08-16",
+      "positive": 0,
+      "neutral": 3,
+      "negative": 0
+    },
+    {
+      "date": "2023-08-17",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-08-21",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 1
+    },
+    {
+      "date": "2023-08-22",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-08-23",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 1
+    },
+    {
+      "date": "2023-08-25",
+      "positive": 2,
+      "neutral": 2,
+      "negative": 1
+    },
+    {
+      "date": "2023-08-28",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0
+    },
+    {
+      "date": "2023-08-29",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 2
+    },
+    {
+      "date": "2023-08-30",
+      "positive": 2,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-09-01",
+      "positive": 1,
+      "neutral": 3,
+      "negative": 1
+    },
+    {
+      "date": "2023-09-02",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-09-05",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-09-06",
+      "positive": 1,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-09-07",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-09-11",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2023-09-12",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2023-09-13",
+      "positive": 2,
+      "neutral": 2,
+      "negative": 1
+    },
+    {
+      "date": "2023-09-14",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0
+    },
+    {
+      "date": "2023-09-15",
+      "positive": 0,
+      "neutral": 2,
+      "negative": 0
+    },
+    {
+      "date": "2023-09-17",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0
+    },
+    {
+      "date": "2023-09-18",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 1
+    },
+    {
+      "date": "2023-09-19",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-09-20",
+      "positive": 3,
+      "neutral": 10,
+      "negative": 0
+    },
+    {
+      "date": "2023-09-21",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-09-25",
+      "positive": 0,
+      "neutral": 2,
+      "negative": 0
+    },
+    {
+      "date": "2023-10-04",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-10-05",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-10-06",
+      "positive": 2,
+      "neutral": 0,
+      "negative": 0
+    },
+    {
+      "date": "2023-10-10",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-10-11",
+      "positive": 1,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-10-12",
+      "positive": 1,
+      "neutral": 1,
+      "negative": 1
+    },
+    {
+      "date": "2023-10-17",
+      "positive": 0,
+      "neutral": 2,
+      "negative": 0
+    },
+    {
+      "date": "2023-10-18",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-10-23",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-10-30",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-10-31",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-11-01",
+      "positive": 2,
+      "neutral": 1,
+      "negative": 2
+    },
+    {
+      "date": "2023-11-02",
+      "positive": 1,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-11-03",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 2
+    },
+    {
+      "date": "2023-11-06",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 2
+    },
+    {
+      "date": "2023-11-09",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0
+    },
+    {
+      "date": "2023-11-10",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2023-11-14",
+      "positive": 1,
+      "neutral": 3,
+      "negative": 1
+    },
+    {
+      "date": "2023-11-20",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2023-11-21",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2023-11-28",
+      "positive": 0,
+      "neutral": 2,
+      "negative": 0
+    },
+    {
+      "date": "2023-11-29",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-12-03",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-12-07",
+      "positive": 0,
+      "neutral": 2,
+      "negative": 1
+    },
+    {
+      "date": "2023-12-08",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 4
+    },
+    {
+      "date": "2023-12-11",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 1
+    },
+    {
+      "date": "2023-12-12",
+      "positive": 1,
+      "neutral": 2,
+      "negative": 1
+    },
+    {
+      "date": "2023-12-13",
+      "positive": 1,
+      "neutral": 11,
+      "negative": 0
+    },
+    {
+      "date": "2023-12-14",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 1
+    },
+    {
+      "date": "2023-12-15",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-12-18",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2023-12-22",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2024-01-02",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2024-01-03",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2024-01-31",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 4
+    },
+    {
+      "date": "2024-02-01",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 1
+    },
+    {
+      "date": "2024-02-02",
+      "positive": 5,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2024-02-04",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 1
+    },
+    {
+      "date": "2024-03-01",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 1
+    },
+    {
+      "date": "2024-03-08",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2024-03-11",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0
+    },
+    {
+      "date": "2024-03-17",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2024-04-05",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 2
+    },
+    {
+      "date": "2024-04-12",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2024-05-02",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0
+    },
+    {
+      "date": "2024-05-03",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 3
+    },
+    {
+      "date": "2024-06-04",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2024-06-05",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2024-06-07",
+      "positive": 2,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2024-06-10",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 3
+    },
+    {
+      "date": "2024-06-11",
+      "positive": 2,
+      "neutral": 0,
+      "negative": 0
+    },
+    {
+      "date": "2024-06-12",
+      "positive": 1,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2024-06-13",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2024-06-14",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2024-06-24",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2024-06-27",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0
+    },
+    {
+      "date": "2024-06-28",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0
+    },
+    {
+      "date": "2024-07-02",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2024-07-03",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2024-07-04",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 1
+    },
+    {
+      "date": "2024-07-05",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2024-07-09",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2024-07-11",
+      "positive": 1,
+      "neutral": 1,
+      "negative": 2
+    },
+    {
+      "date": "2024-07-12",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2024-07-15",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2024-07-22",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2024-07-23",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2024-07-24",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2024-07-26",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 2
+    },
+    {
+      "date": "2024-07-27",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2024-07-29",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2024-08-01",
+      "positive": 0,
+      "neutral": 2,
+      "negative": 1
+    },
+    {
+      "date": "2024-08-02",
+      "positive": 1,
+      "neutral": 2,
+      "negative": 5
+    },
+    {
+      "date": "2024-08-05",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2024-08-06",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2024-08-07",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2024-08-11",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2024-08-12",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2024-08-14",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 4
+    },
+    {
+      "date": "2024-08-16",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0
+    },
+    {
+      "date": "2024-08-20",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2024-08-21",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 4
+    },
+    {
+      "date": "2024-08-22",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2024-08-23",
+      "positive": 1,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2024-08-30",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2024-09-03",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2024-09-05",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 1
+    },
+    {
+      "date": "2024-09-06",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 4
+    },
+    {
+      "date": "2024-09-09",
+      "positive": 0,
+      "neutral": 2,
+      "negative": 1
+    },
+    {
+      "date": "2024-09-10",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0
+    },
+    {
+      "date": "2024-09-11",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 4
+    },
+    {
+      "date": "2024-09-13",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2024-09-16",
+      "positive": 1,
+      "neutral": 2,
+      "negative": 2
+    },
+    {
+      "date": "2024-09-17",
+      "positive": 0,
+      "neutral": 2,
+      "negative": 1
+    },
+    {
+      "date": "2024-09-18",
+      "positive": 3,
+      "neutral": 14,
+      "negative": 8
+    },
+    {
+      "date": "2024-09-19",
+      "positive": 2,
+      "neutral": 3,
+      "negative": 0
+    },
+    {
+      "date": "2024-09-20",
+      "positive": 0,
+      "neutral": 3,
+      "negative": 1
+    },
+    {
+      "date": "2024-09-24",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 1
+    },
+    {
+      "date": "2024-09-26",
+      "positive": 0,
+      "neutral": 2,
+      "negative": 0
+    },
+    {
+      "date": "2024-10-02",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2024-10-03",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0
+    },
+    {
+      "date": "2024-10-04",
+      "positive": 5,
+      "neutral": 0,
+      "negative": 3
+    },
+    {
+      "date": "2024-10-09",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2024-10-10",
+      "positive": 0,
+      "neutral": 2,
+      "negative": 2
+    },
+    {
+      "date": "2024-10-11",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2024-10-15",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 1
+    },
+    {
+      "date": "2024-10-22",
+      "positive": 1,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2024-10-23",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2024-10-29",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2024-10-30",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2024-10-31",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 2
+    },
+    {
+      "date": "2024-11-01",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2024-11-04",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2024-11-06",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 1
+    },
+    {
+      "date": "2024-11-07",
+      "positive": 1,
+      "neutral": 5,
+      "negative": 6
+    },
+    {
+      "date": "2024-11-10",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2024-11-12",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2024-11-13",
+      "positive": 6,
+      "neutral": 4,
+      "negative": 0
+    },
+    {
+      "date": "2024-11-21",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2024-12-04",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2024-12-06",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0
+    },
+    {
+      "date": "2024-12-10",
+      "positive": 2,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2024-12-11",
+      "positive": 2,
+      "neutral": 2,
+      "negative": 1
+    },
+    {
+      "date": "2024-12-12",
+      "positive": 0,
+      "neutral": 2,
+      "negative": 0
+    },
+    {
+      "date": "2024-12-16",
+      "positive": 0,
+      "neutral": 2,
+      "negative": 0
+    },
+    {
+      "date": "2024-12-18",
+      "positive": 0,
+      "neutral": 5,
+      "negative": 5
+    },
+    {
+      "date": "2024-12-19",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 2
+    },
+    {
+      "date": "2024-12-20",
+      "positive": 0,
+      "neutral": 2,
+      "negative": 0
+    },
+    {
+      "date": "2025-01-01",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2025-03-18",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2025-03-20",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2025-03-25",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2025-06-26",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2025-07-03",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2025-07-16",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2025-07-24",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0
+    },
+    {
+      "date": "2025-08-04",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 1
+    },
+    {
+      "date": "2025-08-11",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2025-08-12",
+      "positive": 7,
+      "neutral": 3,
+      "negative": 3
+    },
+    {
+      "date": "2025-08-13",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2025-08-14",
+      "positive": 0,
+      "neutral": 2,
+      "negative": 1
+    },
+    {
+      "date": "2025-08-21",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 1
+    },
+    {
+      "date": "2025-08-22",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 2
+    },
+    {
+      "date": "2025-08-29",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2025-09-03",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2025-09-04",
+      "positive": 0,
+      "neutral": 3,
+      "negative": 3
+    },
+    {
+      "date": "2025-09-05",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 14
+    },
+    {
+      "date": "2025-09-06",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2025-09-07",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2025-09-08",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2025-09-09",
+      "positive": 1,
+      "neutral": 1,
+      "negative": 2
+    },
+    {
+      "date": "2025-09-10",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2025-09-11",
+      "positive": 2,
+      "neutral": 1,
+      "negative": 2
+    },
+    {
+      "date": "2025-09-16",
+      "positive": 2,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2025-09-17",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 2
+    },
+    {
+      "date": "2025-09-18",
+      "positive": 0,
+      "neutral": 3,
+      "negative": 0
+    },
+    {
+      "date": "2025-09-19",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2025-09-23",
+      "positive": 0,
+      "neutral": 2,
+      "negative": 0
+    },
+    {
+      "date": "2025-09-24",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2025-09-25",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 1
+    },
+    {
+      "date": "2025-09-29",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0
+    },
+    {
+      "date": "2025-09-30",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2025-10-01",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 3
+    },
+    {
+      "date": "2025-10-02",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2025-10-03",
+      "positive": 0,
+      "neutral": 2,
+      "negative": 4
+    },
+    {
+      "date": "2025-10-08",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2025-10-09",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 1
+    },
+    {
+      "date": "2025-10-10",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 1
+    },
+    {
+      "date": "2025-10-14",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 2
+    },
+    {
+      "date": "2025-10-15",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 1
+    },
+    {
+      "date": "2025-10-17",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 1
+    },
+    {
+      "date": "2025-10-21",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2025-10-22",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 2
+    },
+    {
+      "date": "2025-10-23",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2025-10-24",
+      "positive": 7,
+      "neutral": 1,
+      "negative": 2
+    },
+    {
+      "date": "2025-10-27",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 3
+    },
+    {
+      "date": "2025-10-28",
+      "positive": 0,
+      "neutral": 2,
+      "negative": 1
+    },
+    {
+      "date": "2025-10-29",
+      "positive": 1,
+      "neutral": 5,
+      "negative": 12
+    },
+    {
+      "date": "2025-10-30",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2025-10-31",
+      "positive": 0,
+      "neutral": 2,
+      "negative": 1
+    },
+    {
+      "date": "2025-11-03",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2025-11-05",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2025-11-06",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 1
+    },
+    {
+      "date": "2025-11-07",
+      "positive": 0,
+      "neutral": 2,
+      "negative": 2
+    },
+    {
+      "date": "2025-11-11",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2025-11-14",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2025-11-19",
+      "positive": 0,
+      "neutral": 2,
+      "negative": 2
+    },
+    {
+      "date": "2025-11-20",
+      "positive": 1,
+      "neutral": 2,
+      "negative": 10
+    },
+    {
+      "date": "2025-11-21",
+      "positive": 0,
+      "neutral": 3,
+      "negative": 3
+    },
+    {
+      "date": "2025-11-24",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0
+    },
+    {
+      "date": "2025-11-25",
+      "positive": 0,
+      "neutral": 3,
+      "negative": 0
+    },
+    {
+      "date": "2025-11-26",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2025-12-01",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2025-12-03",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2025-12-04",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2025-12-05",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 2
+    },
+    {
+      "date": "2025-12-07",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2025-12-08",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2025-12-09",
+      "positive": 1,
+      "neutral": 1,
+      "negative": 1
+    },
+    {
+      "date": "2025-12-10",
+      "positive": 1,
+      "neutral": 5,
+      "negative": 12
+    },
+    {
+      "date": "2025-12-11",
+      "positive": 1,
+      "neutral": 1,
+      "negative": 1
+    },
+    {
+      "date": "2025-12-12",
+      "positive": 1,
+      "neutral": 2,
+      "negative": 0
+    },
+    {
+      "date": "2025-12-15",
+      "positive": 0,
+      "neutral": 1,
+      "negative": 2
+    },
+    {
+      "date": "2025-12-16",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 8
+    },
+    {
+      "date": "2025-12-17",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 6
+    },
+    {
+      "date": "2025-12-18",
+      "positive": 2,
+      "neutral": 1,
+      "negative": 6
+    },
+    {
+      "date": "2025-12-19",
+      "positive": 1,
+      "neutral": 1,
+      "negative": 0
+    },
+    {
+      "date": "2025-12-23",
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0
+    },
+    {
+      "date": "2025-12-30",
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1
+    },
+    {
+      "date": "2026-11-11",
+      "positive": 26,
+      "neutral": 23,
+      "negative": 44
+    },
+    {
+      "date": "2026-11-12",
+      "positive": 30,
+      "neutral": 49,
+      "negative": 77
+    },
+    {
+      "date": "2026-11-13",
+      "positive": 26,
+      "neutral": 29,
+      "negative": 53
+    },
+    {
+      "date": "2026-11-19",
+      "positive": 10,
+      "neutral": 15,
+      "negative": 21
+    },
+    {
+      "date": "2026-11-20",
+      "positive": 24,
+      "neutral": 37,
+      "negative": 79
+    },
+    {
+      "date": "2026-11-21",
+      "positive": 23,
+      "neutral": 38,
+      "negative": 59
+    },
+    {
+      "date": "2026-11-22",
+      "positive": 6,
+      "neutral": 19,
+      "negative": 16
+    },
+    {
+      "date": "2026-11-23",
+      "positive": 67,
+      "neutral": 86,
+      "negative": 83
+    },
+    {
+      "date": "2026-11-24",
+      "positive": 3,
+      "neutral": 9,
+      "negative": 4
+    },
+    {
+      "date": "2026-11-25",
+      "positive": 9,
+      "neutral": 9,
+      "negative": 10
+    },
+    {
+      "date": "2026-11-26",
+      "positive": 18,
+      "neutral": 13,
+      "negative": 26
+    },
+    {
+      "date": "2026-11-27",
+      "positive": 41,
+      "neutral": 34,
+      "negative": 32
+    },
+    {
+      "date": "2026-11-29",
+      "positive": 7,
+      "neutral": 18,
+      "negative": 9
+    },
+    {
+      "date": "2026-11-30",
+      "positive": 35,
+      "neutral": 47,
+      "negative": 68
+    },
+    {
+      "date": "2026-12-01",
+      "positive": 28,
+      "neutral": 61,
+      "negative": 58
+    },
+    {
+      "date": "2026-12-02",
+      "positive": 5,
+      "neutral": 6,
+      "negative": 4
+    },
+    {
+      "date": "2026-12-03",
+      "positive": 31,
+      "neutral": 46,
+      "negative": 35
+    },
+    {
+      "date": "2026-12-04",
+      "positive": 53,
+      "neutral": 81,
+      "negative": 162
+    },
+    {
+      "date": "2026-12-05",
+      "positive": 35,
+      "neutral": 62,
+      "negative": 62
+    },
+    {
+      "date": "2026-12-06",
+      "positive": 37,
+      "neutral": 109,
+      "negative": 55
+    },
+    {
+      "date": "2026-12-07",
+      "positive": 56,
+      "neutral": 95,
+      "negative": 96
+    },
+    {
+      "date": "2026-12-08",
+      "positive": 36,
+      "neutral": 90,
+      "negative": 73
+    },
+    {
+      "date": "2026-12-09",
+      "positive": 65,
+      "neutral": 78,
+      "negative": 73
+    },
+    {
+      "date": "2026-12-10",
+      "positive": 36,
+      "neutral": 63,
+      "negative": 91
+    }
+  ],
+  "static": true
+}

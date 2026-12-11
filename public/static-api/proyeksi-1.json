@@ -1,0 +1,32 @@
+{
+  "data_status": "ready",
+  "bulan": 1,
+  "summary": {
+    "bulan": 1,
+    "horizon_hari": 21,
+    "tanggal_acuan": "2026-11-06",
+    "tanggal_target": "2026-12-07",
+    "harga_awal": 4055.3,
+    "harga_prediksi": 3926.87,
+    "return_prediksi_persen": -3.17,
+    "return_per_langkah_persen": -3.17,
+    "langkah_per_bulan": 21,
+    "cpi_yoy_persen": 4.02
+  },
+  "series": [
+    {
+      "bulan_ke": 1,
+      "tanggal_acuan": "2026-11-06",
+      "tanggal_target": "2026-12-07",
+      "harga_awal": 4055.3,
+      "harga_prediksi": 3926.87,
+      "return_prediksi_persen": -3.17
+    }
+  ],
+  "catatan": [
+    "Prediksi horizon panjang dibangun dengan meng-compound hasil XGBoost per 21 hari.",
+    "Hanya perkiraan berbasis data historis harga dan CPI, bukan jaminan pasar.",
+    "Semakin panjang horizon, semakin besar ketidakpastian kumulatif."
+  ],
+  "static": true
+}

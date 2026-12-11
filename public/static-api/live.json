@@ -1,0 +1,51 @@
+{
+  "status": "ok",
+  "quote_status": "live",
+  "quote_label": "Intraday terbaru",
+  "quote_timestamp": "2026-12-11T11:15:00-05:00",
+  "quote_age_minutes": 10.5,
+  "updated_at": "2026-12-11T16:25:28+00:00",
+  "sumber": "Yahoo Finance GC=F (historis lokal s.d. 2026-11-06)",
+  "symbol": "GC=F",
+  "harga_live": 3729.3,
+  "tanggal_penutupan": "2026-11-06",
+  "harga_penutupan": 4055.3,
+  "perubahan_hari_ini_persen": -8.04,
+  "perkiraan_persen": -3.17,
+  "harga_perkiraan": 3926.87,
+  "target_date": "2026-12-07",
+  "sinyal_penutupan": "HOLD",
+  "sinyal": "HOLD",
+  "alasan": [
+    "Perkiraan perubahan harga 21 hari perdagangan -3.17% dibandingkan ambang ±2% memberi sinyal dasar HOLD.",
+    "Sentimen 30 hari sebelum tanggal acuan (2026-10-07 s.d. 2026-11-05): 275 berita (positif 53.8% / netral 8.7% / negatif 37.5%).",
+    "SELL ditahan karena proporsi berita positif 30 hari mencapai 50%."
+  ],
+  "sentimen_30_hari": {
+    "jendela_hari": 30,
+    "tanggal_acuan": "2026-11-06",
+    "mulai": "2026-10-07",
+    "selesai": "2026-11-05",
+    "total": 275,
+    "counts": {
+      "positive": 148,
+      "neutral": 24,
+      "negative": 103
+    },
+    "percent": {
+      "positive": 53.8,
+      "neutral": 8.7,
+      "negative": 37.5
+    },
+    "data_terakhir": "2026-10-11"
+  },
+  "cpi_yoy_persen": 4.02,
+  "catatan": [
+    "Ambang sinyal ±2.0% untuk 21 hari perdagangan.",
+    "Instrumen: Gold Futures GC=F, bukan harga spot XAU/USD.",
+    "Harga live hanya informasi tertunda, tidak dipakai untuk menghitung sinyal.",
+    "Data Yahoo Finance dapat mengalami keterlambatan.",
+    "Hasil model bukan jaminan keuntungan atau saran investasi."
+  ],
+  "static": true
+}

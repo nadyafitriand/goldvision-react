@@ -1,0 +1,13 @@
+# Ekstra opsional untuk klasifikasi sentimen FinBERT.
+#
+# Pasang di lokal kalau mau menjalankan:
+#   pip install -r requirements.txt -r requirements-ml.txt
+#
+# Di server TIDAK perlu di-install. Tanpa library ini, backend tetap jalan:
+# news_store.py menangkap error saat memuat pipeline dan berita baru
+# diberi sentimen "belum dinilai". Arsip sentimen yang sudah dilabeli
+# (artifacts/news_sentiment.csv) tetap terbaca normal.
+#
+# Ukuran: torch + transformers menambah sekitar 713 MB.
+transformers>=4.40,<5
+torch>=2.2

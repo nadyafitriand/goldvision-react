@@ -1,0 +1,195 @@
+{
+  "run_tanggal": "2026-12-07",
+  "data_awal": "2021-11-08",
+  "data_akhir": "2026-11-06",
+  "periode_uji": "2024-10-08 s.d. 2026-10-08",
+  "baris_valid": 1188,
+  "horizon_hari": 21,
+  "jumlah_fold": 4,
+  "ukuran_test_per_fold": 126,
+  "walk_forward": {
+    "tanpa_cpi": {
+      "MAE": 219.55318667454074,
+      "RMSE": 262.0386684774404,
+      "akurasi_arah": 0.5198412698412699
+    },
+    "dengan_cpi": {
+      "MAE": 204.49520542064937,
+      "RMSE": 252.76391774224987,
+      "akurasi_arah": 0.6150793650793651
+    },
+    "baseline": {
+      "MAE": 207.02599128844244,
+      "RMSE": 256.11094219278425,
+      "akurasi_arah": 0.5952380952380952
+    }
+  },
+  "per_periode": [
+    {
+      "fold": 1,
+      "periode_uji": "2024-10-08 s.d. 2025-04-08",
+      "n_latih": 663,
+      "n_uji": 126,
+      "Baseline_MAE": 131.39046611483136,
+      "Baseline_RMSE": 162.31623518831802,
+      "Proporsi_naik": 0.753968253968254,
+      "A_tanpa_cpi_MAE": 136.84327546247127,
+      "A_tanpa_cpi_RMSE": 166.29945716674843,
+      "A_tanpa_cpi_DA": 0.4603174603174603,
+      "B_dengan_cpi_MAE": 116.73432165664913,
+      "B_dengan_cpi_RMSE": 142.8131115310198,
+      "B_dengan_cpi_DA": 0.753968253968254,
+      "model_lebih_baik": true,
+      "model_tanpa_cpi_lebih_baik": false
+    },
+    {
+      "fold": 2,
+      "periode_uji": "2025-04-09 s.d. 2025-10-07",
+      "n_latih": 789,
+      "n_uji": 126,
+      "Baseline_MAE": 157.01982770647322,
+      "Baseline_RMSE": 213.3536376141017,
+      "Proporsi_naik": 0.7222222222222222,
+      "A_tanpa_cpi_MAE": 139.3958153401811,
+      "A_tanpa_cpi_RMSE": 181.485277278358,
+      "A_tanpa_cpi_DA": 0.6666666666666666,
+      "B_dengan_cpi_MAE": 116.04086017087418,
+      "B_dengan_cpi_RMSE": 146.816523515205,
+      "B_dengan_cpi_DA": 0.7301587301587301,
+      "model_lebih_baik": true,
+      "model_tanpa_cpi_lebih_baik": true
+    },
+    {
+      "fold": 3,
+      "periode_uji": "2025-10-08 s.d. 2026-04-09",
+      "n_latih": 915,
+      "n_uji": 126,
+      "Baseline_MAE": 283.51986452132934,
+      "Baseline_RMSE": 347.67346831430444,
+      "Proporsi_naik": 0.6666666666666666,
+      "A_tanpa_cpi_MAE": 254.62210718682545,
+      "A_tanpa_cpi_RMSE": 319.4119833794876,
+      "A_tanpa_cpi_DA": 0.6825396825396826,
+      "B_dengan_cpi_MAE": 244.38842999150478,
+      "B_dengan_cpi_RMSE": 345.35491724956495,
+      "B_dengan_cpi_DA": 0.6825396825396826,
+      "model_lebih_baik": true,
+      "model_tanpa_cpi_lebih_baik": true
+    },
+    {
+      "fold": 4,
+      "periode_uji": "2026-04-10 s.d. 2026-10-08",
+      "n_latih": 1041,
+      "n_uji": 126,
+      "Baseline_MAE": 256.17380681113593,
+      "Baseline_RMSE": 301.1004276544128,
+      "Proporsi_naik": 0.23809523809523808,
+      "A_tanpa_cpi_MAE": 347.3515487086852,
+      "A_tanpa_cpi_RMSE": 380.9579560851675,
+      "A_tanpa_cpi_DA": 0.2698412698412698,
+      "B_dengan_cpi_MAE": 340.81720986356936,
+      "B_dengan_cpi_RMSE": 376.07111867320964,
+      "B_dengan_cpi_DA": 0.29365079365079366,
+      "model_lebih_baik": false,
+      "model_tanpa_cpi_lebih_baik": false
+    }
+  ],
+  "uji_21_hari": [
+    {
+      "cutoff": "2025-03-03",
+      "n_latih": 763,
+      "n_uji": 21,
+      "MAE_baseline": 231.33806501116072,
+      "Proporsi_naik": 1.0,
+      "MAE_tanpa_cpi": 208.86915738555712,
+      "DA_tanpa_cpi": 0.8095238095238095,
+      "MAE_dengan_cpi": 118.45453462735584,
+      "DA_dengan_cpi": 1.0
+    },
+    {
+      "cutoff": "2025-04-01",
+      "n_latih": 784,
+      "n_uji": 21,
+      "MAE_baseline": 122.1238025483631,
+      "Proporsi_naik": 0.5714285714285714,
+      "MAE_tanpa_cpi": 92.402052167011,
+      "DA_tanpa_cpi": 0.8095238095238095,
+      "MAE_dengan_cpi": 105.1508854934911,
+      "DA_dengan_cpi": 0.7142857142857143
+    },
+    {
+      "cutoff": "2025-05-01",
+      "n_latih": 805,
+      "n_uji": 21,
+      "MAE_baseline": 89.5190197172619,
+      "Proporsi_naik": 0.6666666666666666,
+      "MAE_tanpa_cpi": 71.64256277276547,
+      "DA_tanpa_cpi": 0.5238095238095238,
+      "MAE_dengan_cpi": 111.78399213375468,
+      "DA_dengan_cpi": 0.6190476190476191
+    },
+    {
+      "cutoff": "2025-06-02",
+      "n_latih": 826,
+      "n_uji": 21,
+      "MAE_baseline": 42.13809058779762,
+      "Proporsi_naik": 0.3333333333333333,
+      "MAE_tanpa_cpi": 81.31739618105625,
+      "DA_tanpa_cpi": 0.38095238095238093,
+      "MAE_dengan_cpi": 28.205396168719744,
+      "DA_dengan_cpi": 0.7142857142857143
+    },
+    {
+      "cutoff": "2025-07-01",
+      "n_latih": 846,
+      "n_uji": 21,
+      "MAE_baseline": 76.91427176339286,
+      "Proporsi_naik": 0.8095238095238095,
+      "MAE_tanpa_cpi": 75.80603932354522,
+      "DA_tanpa_cpi": 0.5714285714285714,
+      "MAE_dengan_cpi": 76.44466346351935,
+      "DA_dengan_cpi": 0.2857142857142857
+    },
+    {
+      "cutoff": "2025-08-01",
+      "n_latih": 869,
+      "n_uji": 21,
+      "MAE_baseline": 303.9857235863095,
+      "Proporsi_naik": 1.0,
+      "MAE_tanpa_cpi": 236.22254002146656,
+      "DA_tanpa_cpi": 1.0,
+      "MAE_dengan_cpi": 194.0388110437066,
+      "DA_dengan_cpi": 0.8571428571428571
+    },
+    {
+      "cutoff": "2025-09-01",
+      "n_latih": 889,
+      "n_uji": 21,
+      "MAE_baseline": 353.9380696614583,
+      "Proporsi_naik": 1.0,
+      "MAE_tanpa_cpi": 301.1850752837331,
+      "DA_tanpa_cpi": 0.8571428571428571,
+      "MAE_dengan_cpi": 222.0671955905037,
+      "DA_dengan_cpi": 1.0
+    },
+    {
+      "cutoff": "2025-10-01",
+      "n_latih": 911,
+      "n_uji": 21,
+      "MAE_baseline": 103.433349609375,
+      "Proporsi_naik": 0.42857142857142855,
+      "MAE_tanpa_cpi": 79.6965609990217,
+      "DA_tanpa_cpi": 0.7142857142857143,
+      "MAE_dengan_cpi": 104.42239026445479,
+      "DA_dengan_cpi": 0.5238095238095238
+    }
+  ],
+  "uji_21_hari_rata2": {
+    "MAE_baseline": 165.4237990606399,
+    "Proporsi_naik": 0.7261904761904762,
+    "MAE_tanpa_cpi": 143.39267301676955,
+    "DA_tanpa_cpi": 0.7083333333333333,
+    "MAE_dengan_cpi": 120.07098359818823,
+    "DA_dengan_cpi": 0.7142857142857143
+  }
+}

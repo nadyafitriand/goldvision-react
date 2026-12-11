@@ -1,0 +1,13 @@
+# Jangan masukkan .venv (1,2 GB) dan cache Python ke image Docker.
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Jangan ikut test/lokal
+.git/
+.gitignore
+*.md

@@ -1,0 +1,21 @@
+{
+  "status": "ok",
+  "tanggal": "2026-11-06",
+  "jendela_hari": 30,
+  "jumlah_berita": 275,
+  "proporsi": {
+    "positive": 53.8,
+    "neutral": 8.7,
+    "negative": 37.5
+  },
+  "prediksi_persen": -3.17,
+  "sinyal_mentah": "SELL",
+  "sinyal_akhir": "HOLD",
+  "pengaruh": "SELL ditahan karena proporsi berita positif 30 hari mencapai 50%.",
+  "catatan": [
+    "Sentimen dipakai sebagai penahan sinyal, bukan sebagai prediktor harga utama.",
+    "Pada uji sebelumnya, menambahkan skor sentimen sebagai fitur belum menurunkan kesalahan prediksi.",
+    "Berita berasal dari arsip dan berita terbaru dari Google News."
+  ],
+  "static": true
+}

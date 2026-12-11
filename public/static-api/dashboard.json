@@ -1,0 +1,91 @@
+{
+  "data_status": "ready",
+  "messages": [],
+  "price": {
+    "date": "2026-11-06",
+    "close": 4055.3,
+    "change_1d_percent": -1.41,
+    "data_rows": 1258
+  },
+  "prediction": {
+    "as_of_date": "2026-11-06",
+    "target_date": "2026-12-07",
+    "horizon_trading_days": 21,
+    "current_price": 4055.3,
+    "predicted_price": 3926.87,
+    "predicted_change_percent": -3.17
+  },
+  "sentiment": {
+    "total": 965,
+    "counts": {
+      "positive": 191,
+      "neutral": 408,
+      "negative": 366
+    },
+    "percent": {
+      "positive": 19.79,
+      "neutral": 42.28,
+      "negative": 37.93
+    },
+    "window_30_hari": {
+      "jendela_hari": 30,
+      "tanggal_acuan": "2026-11-06",
+      "mulai": "2026-10-07",
+      "selesai": "2026-11-05",
+      "total": 275,
+      "counts": {
+        "positive": 148,
+        "neutral": 24,
+        "negative": 103
+      },
+      "percent": {
+        "positive": 53.8,
+        "neutral": 8.7,
+        "negative": 37.5
+      },
+      "data_terakhir": "2026-10-11"
+    },
+    "periode": "2022-01-13 s.d. 2025-12-30"
+  },
+  "macro": {
+    "period": "2026-09",
+    "release_date": "2026-10-20",
+    "release_source": "estimasi_konservatif",
+    "cpi_index": 336.298,
+    "cpi_yoy_percent": 4.02
+  },
+  "recommendation": {
+    "signal": "HOLD",
+    "reasons": [
+      "Perkiraan perubahan harga 21 hari perdagangan -3.17% dibandingkan ambang ±2% memberi sinyal dasar HOLD.",
+      "Sentimen 30 hari sebelum tanggal acuan (2026-10-07 s.d. 2026-11-05): 275 berita (positif 53.8% / netral 8.7% / negatif 37.5%).",
+      "SELL ditahan karena proporsi berita positif 30 hari mencapai 50%."
+    ],
+    "rule_based": true,
+    "rules": {
+      "buy_threshold_pct": 2.0,
+      "sell_threshold_pct": -2.0,
+      "sentiment_share": 0.5
+    },
+    "sentiment_window": {
+      "jendela_hari": 30,
+      "tanggal_acuan": "2026-11-06",
+      "mulai": "2026-10-07",
+      "selesai": "2026-11-05",
+      "total": 275,
+      "counts": {
+        "positive": 148,
+        "neutral": 24,
+        "negative": 103
+      },
+      "percent": {
+        "positive": 53.8,
+        "neutral": 8.7,
+        "negative": 37.5
+      },
+      "data_terakhir": "2026-10-11"
+    },
+    "disclaimer": "Indikasi berbasis aturan penelitian, bukan jaminan keuntungan atau nasihat investasi."
+  },
+  "static": true
+}
