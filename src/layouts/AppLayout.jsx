@@ -22,6 +22,7 @@ import StatusPill from '../components/StatusPill';
 import MarketTicker from '../components/MarketTicker';
 
 import { api } from '../lib/api';
+import { useGoldMarketStatus } from '../lib/market';
 
 
 const links = [
@@ -183,6 +184,7 @@ export default function AppLayout() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [online, setOnline] = useState(false);
   const [updatedAt, setUpdatedAt] = useState(null);
+  const marketStatus = useGoldMarketStatus();
 
   const location = useLocation();
 
@@ -339,7 +341,7 @@ export default function AppLayout() {
 
 
         {/* Market Ticker */}
-        <MarketTicker online={online} />
+        <MarketTicker online={online} marketStatus={marketStatus} />
 
 
         {/* Page Content */}

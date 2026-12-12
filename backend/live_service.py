@@ -2,6 +2,7 @@
 import datetime as dt
 import threading
 import time
+from zoneinfo import ZoneInfo
 
 import pandas as pd
 
@@ -383,6 +384,34 @@ def predict_price(prices, cpi, model):
     }
 
 
+def get_market_status(now_utc=None):
+    """Status buka/tutup pasar CME Gold Futures (GC=F) berbasis waktu New York."""
+    ny_tz = ZoneInfo("America/New_York")
+    now_ny = (
+        dt.datetime.now(dt.timezone.utc) if now_utc is None else now_utc
+    ).astimezone(ny_tz)
+    weekday = now_ny.weekday()  # 0=Senin .. 4=Jumat, 5=Sabtu, 6=Minggu
+    mins = now_ny.hour * 60 + now_ny.minute
+
+    if weekday == 5 or (weekday == 4 and mins >= 17 * 60) or (weekday == 6 and mins < 18 * 60):
+        return {
+            "is_open": False,
+            "code": "closed_weekend",
+            "label": "Pasar tutup (akhir pekan)",
+        }
+    if 17 * 60 <= mins < 18 * 60:
+        return {
+            "is_open": False,
+            "code": "closed_break",
+            "label": "Pasar tutup (jeda harian)",
+        }
+    return {
+        "is_open": True,
+        "code": "open",
+        "label": "Pasar buka",
+    }
+
+
 def compute_live(force=False):
 
     now = time.time()
@@ -474,17 +503,23 @@ def compute_live(force=False):
                 periods=HORIZON + 1
             )[-1]
 
+            market_status = get_market_status()
+
             quote_status = (
                 quote["status"]
                 if quote
                 else "close"
             )
 
-            quote_label = {
-                "live": "Intraday terbaru",
-                "delayed": "Intraday tertunda",
-                "close": "Penutupan terakhir"
-            }[quote_status]
+            quote_label = (
+                market_status["label"]
+                if not market_status["is_open"]
+                else {
+                    "live": "Intraday terbaru",
+                    "delayed": "Intraday tertunda",
+                    "close": "Penutupan terakhir",
+                }[quote_status]
+            )
 
             notes = [
                 f"Ambang sinyal ±{THRESH}% untuk {HORIZON} hari perdagangan.",
@@ -507,6 +542,7 @@ def compute_live(force=False):
             result = {
                 "status": "ok",
 
+                "market_status": market_status,
                 "quote_status": quote_status,
                 "quote_label": quote_label,
 

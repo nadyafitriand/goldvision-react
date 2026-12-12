@@ -1,4 +1,4 @@
-﻿import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
 
 import {
   ArrowDownRight,
@@ -25,6 +25,7 @@ import {
   normalizePriceRows,
   toNumber,
 } from '../lib/api';
+import { useGoldMarketStatus } from '../lib/market';
 
 const SIGNAL_STYLE = {
   BUY: { text: 'text-emerald-300', box: 'border-emerald-300/25 bg-emerald-300/[.06]' },
@@ -56,9 +57,9 @@ function formatTime(value) {
       });
 }
 
-// Harga Yahoo diperiksa setiap 30 detik.
+// Harga Yahoo diperiksa setiap 30 detik saat pasar buka.
 // Keputusan tetap berasal dari prediksi XGBoost backend.
-function useLiveQuote(refreshKey) {
+function useLiveQuote(refreshKey, isMarketOpen) {
   const [state, setState] = useState({ data: null, error: null, loading: true });
 
   useEffect(() => {
@@ -81,14 +82,14 @@ function useLiveQuote(refreshKey) {
     };
 
     load();
-    const timer = setInterval(load, LIVE_REFRESH_MS);
+    const timer = isMarketOpen ? setInterval(load, LIVE_REFRESH_MS) : null;
 
     return () => {
       active = false;
-      clearInterval(timer);
+      if (timer) clearInterval(timer);
       if (controller) controller.abort();
     };
-  }, [refreshKey]);
+  }, [refreshKey, isMarketOpen]);
 
   return state;
 }
@@ -109,20 +110,23 @@ function decisionFromLive(live) {
   };
 }
 
-function LiveCard({ live }) {
+function LiveCard({ live, market }) {
   const data = live.data;
   const price = toNumber(data?.harga_live);
   const hasLive = Number.isFinite(price);
+  const isMarketOpen = market?.isOpen ?? true;
 
   const quoteStatus = data?.quote_status;
 
-  const statusText = !hasLive
-    ? 'Quote intraday tidak tersedia'
-    : quoteStatus === 'live'
-      ? 'Quote terbaru'
-      : quoteStatus === 'delayed'
-        ? 'Quote tertunda'
-        : 'Data intraday';
+  const statusText = !isMarketOpen
+    ? market.label
+    : !hasLive
+      ? 'Quote intraday tidak tersedia'
+      : quoteStatus === 'live'
+        ? 'Quote terbaru'
+        : quoteStatus === 'delayed'
+          ? 'Quote tertunda'
+          : 'Data intraday';
 
   const timestamp =
     data?.quote_timestamp || data?.updated_at;
@@ -135,7 +139,9 @@ function LiveCard({ live }) {
         </p>
 
         <p className="mt-1 text-[9px] text-slate-600">
-          Intraday tertunda · hanya informasi
+          {isMarketOpen
+            ? 'Intraday tertunda · hanya informasi'
+            : 'Pasar tutup · quote terakhir sebelum tutup'}
         </p>
       </div>
 
@@ -156,16 +162,18 @@ function LiveCard({ live }) {
       </div>
 
       <div className="grid gap-2">
-        <StatusPill online={hasLive}>
+        <StatusPill online={isMarketOpen && hasLive}>
           {statusText}
         </StatusPill>
 
         <p className="text-[9px] text-slate-500">
-          Waktu quote: {formatTime(timestamp)}
+          {isMarketOpen ? 'Waktu quote' : 'Quote terakhir'}: {formatTime(timestamp)}
         </p>
 
         <p className="text-[9px] text-slate-500">
-          Pemeriksaan otomatis setiap 30 detik
+          {isMarketOpen
+            ? 'Pemeriksaan otomatis setiap 30 detik'
+            : market?.detail || 'Pasar tutup, pemeriksaan intraday dijeda'}
         </p>
 
         <p className="border-t border-white/[.06] pt-2 text-[8px] leading-5 text-slate-600">
@@ -296,7 +304,8 @@ export default function Dashboard() {
   const [refreshKey, setRefreshKey] = useState(0);
   const [forecastMonths, setForecastMonths] = useState(3);
 
-  const live = useLiveQuote(refreshKey);
+  const market = useGoldMarketStatus();
+  const live = useLiveQuote(refreshKey, market.isOpen);
   const history = useApiResource(loadHistory, refreshKey);
 
   const decision = useMemo(() => decisionFromLive(live.data), [live.data]);
@@ -351,7 +360,7 @@ export default function Dashboard() {
 
       {/* TIGA BAGIAN: live, penutupan, keputusan */}
       <div className="mb-4 grid gap-3 xl:grid-cols-3">
-        <LiveCard live={live} />
+        <LiveCard live={live} market={market} />
         <CloseCard closePrice={closePrice} closeDate={closeDate} closeChange={closeChange} />
         <DecisionCard decision={decision} error={live.error} />
       </div>

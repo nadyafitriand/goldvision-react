@@ -4,7 +4,9 @@ import {
   RadioTower,
 } from 'lucide-react';
 
-export default function MarketTicker({ online = false }) {
+export default function MarketTicker({ online = false, marketStatus = null }) {
+  const isMarketOpen = marketStatus ? marketStatus.isOpen : true;
+
   return (
     <div className="market-ticker border-b border-white/[.055] bg-[#0b0f13]">
 
@@ -41,6 +43,20 @@ export default function MarketTicker({ online = false }) {
           </span>
 
         </div>
+
+        {marketStatus && (
+          <div className="flex shrink-0 items-center gap-2 border-l border-white/[.07] pl-5">
+            <span className="text-[10px] text-slate-500">
+              Sesi pasar
+            </span>
+            <span className={`inline-flex items-center gap-1.5 text-[9px] font-semibold uppercase tracking-wider ${
+              isMarketOpen ? 'text-emerald-300' : 'text-amber-200'
+            }`}>
+              <CircleDot size={8} className="fill-current" />
+              {marketStatus.shortLabel}
+            </span>
+          </div>
+        )}
 
         <div className="flex shrink-0 items-center gap-2 border-l border-white/[.07] pl-5">
 

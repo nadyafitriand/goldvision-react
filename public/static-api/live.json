@@ -1,10 +1,15 @@
 {
   "status": "ok",
+  "market_status": {
+    "is_open": false,
+    "code": "closed_weekend",
+    "label": "Pasar tutup (akhir pekan)"
+  },
   "quote_status": "delayed",
-  "quote_label": "Intraday tertunda",
+  "quote_label": "Pasar tutup (akhir pekan)",
   "quote_timestamp": "2026-12-11T16:59:00-05:00",
-  "quote_age_minutes": 791.5,
-  "updated_at": "2026-12-12T11:10:31+00:00",
+  "quote_age_minutes": 799.5,
+  "updated_at": "2026-12-12T11:18:30+00:00",
   "sumber": "Yahoo Finance GC=F (historis lokal s.d. 2026-12-11)",
   "symbol": "GC=F",
   "harga_live": 3743.7,
