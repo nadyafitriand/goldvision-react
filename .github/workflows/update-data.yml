@@ -1,0 +1,90 @@
+name: Update Gold Data
+
+# Auto-update dataset harga emas + snapshot statis tiap tanggal 1 jam 08:00 UTC.
+# Sumber data: Yahoo Finance (ticker GC=F) lewat yfinance.
+# Setelah CSV dan snapshot berubah, commit balik ke repo supaya Vercel
+# auto-rebuild karena repo sudah terhubung ke Vercel Project.
+on:
+  schedule:
+    # 08:00 UTC tiap tanggal 1 = 15:00 WIB. Lewat jadwal closing harian
+    # Yahoo Finance (akhir hari UTC), jadi data akhir bulan sebelumnya
+    # sudah tersedia.
+    - cron: "0 8 1 * *"
+  workflow_dispatch:
+    # Bisa dijalankan manual dari tab Actions.
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          # Ambil history lengkap supaya git push di akhir tidak ditolak
+          # karena non-fast-forward.
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+
+      - name: Install Python dependencies
+        working-directory: backend
+        run: |
+          python -m pip install --upgrade pip
+          # Hanya butuh pandas + yfinance. requirements.txt penuh di-skip
+          # karena tidak ada torch / xgboost yang berat di workflow ini.
+          pip install "pandas>=2.2.2" "yfinance>=0.2.54" "requests>=2.32.0"
+
+      - name: Fetch latest gold prices from Yahoo Finance
+        working-directory: backend
+        env:
+          # Cegah yfinance nge-cache saat workflow gagal di tengah jalan.
+          PYTHONUNBUFFERED: "1"
+        run: |
+          python scripts/fetch_gold.py
+
+      - name: Regenerate static snapshot (export_static.py)
+        working-directory: backend
+        env:
+          PYTHONUNBUFFERED: "1"
+          GV_LIVE: "1"
+        run: |
+          # Backend modules dipakai untuk generate snapshot.
+          pip install "fastapi==0.115.0" "numpy==1.26.4" "xgboost==2.1.1" \
+                      "scikit-learn==1.5.1" "openpyxl==3.1.5"
+          python export_static.py
+
+      - name: Check git status
+        run: |
+          echo "Files changed:"
+          git status --short
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add backend/data/gold_historical_data.csv \
+                  public/static-api \
+                  backend/artifacts/metrics.json \
+                  backend/artifacts/forecast_test.csv 2>/dev/null || true
+          # Kalau tidak ada perubahan, skip commit supaya Actions tidak gagal.
+          if git diff --cached --quiet; then
+            echo "Tidak ada perubahan untuk di-commit."
+            exit 0
+          fi
+          git commit -m "chore(data): update gold prices and snapshot ($(date -u +%Y-%m-%d))"
+          git push origin "$GITHUB_REF_NAME"

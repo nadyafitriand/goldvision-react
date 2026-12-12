@@ -15,21 +15,21 @@
   },
   "window_30_hari": {
     "jendela_hari": 30,
-    "tanggal_acuan": "2026-11-06",
-    "mulai": "2026-10-07",
-    "selesai": "2026-11-05",
-    "total": 275,
+    "tanggal_acuan": "2026-12-11",
+    "mulai": "2026-11-11",
+    "selesai": "2026-12-10",
+    "total": 229,
     "counts": {
-      "positive": 148,
-      "neutral": 24,
-      "negative": 103
+      "positive": 50,
+      "neutral": 70,
+      "negative": 109
     },
     "percent": {
-      "positive": 53.8,
-      "neutral": 8.7,
-      "negative": 37.5
+      "positive": 21.8,
+      "neutral": 30.6,
+      "negative": 47.6
     },
-    "data_terakhir": "2026-10-11"
+    "data_terakhir": "2026-11-13"
   },
   "periode": "2022-01-13 s.d. 2026-12-10",
   "unclassified": 6,

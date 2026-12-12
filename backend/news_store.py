@@ -263,8 +263,8 @@ def _anchor_date():
     except Exception:
         pass
 
-    from config import ANCHOR_DATE
-    return ANCHOR_DATE
+    from config import get_anchor_date
+    return get_anchor_date()
 
             
 

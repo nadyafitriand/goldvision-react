@@ -1,17 +1,17 @@
 {
   "status": "ok",
-  "tanggal": "2026-11-06",
+  "tanggal": "2026-12-11",
   "jendela_hari": 30,
-  "jumlah_berita": 275,
+  "jumlah_berita": 229,
   "proporsi": {
-    "positive": 53.8,
-    "neutral": 8.7,
-    "negative": 37.5
+    "positive": 21.8,
+    "neutral": 30.6,
+    "negative": 47.6
   },
-  "prediksi_persen": -3.17,
+  "prediksi_persen": -2.42,
   "sinyal_mentah": "SELL",
-  "sinyal_akhir": "HOLD",
-  "pengaruh": "SELL ditahan karena proporsi berita positif 30 hari mencapai 50%.",
+  "sinyal_akhir": "SELL",
+  "pengaruh": "Sentimen belum mengubah sinyal. Sinyal tetap SELL.",
   "catatan": [
     "Sentimen dipakai sebagai penahan sinyal, bukan sebagai prediktor harga utama.",
     "Pada uji sebelumnya, menambahkan skor sentimen sebagai fitur belum menurunkan kesalahan prediksi.",

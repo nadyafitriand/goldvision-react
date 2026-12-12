@@ -4,71 +4,71 @@
   "summary": {
     "bulan": 7,
     "horizon_hari": 147,
-    "tanggal_acuan": "2026-11-06",
-    "tanggal_target": "2027-06-01",
-    "harga_awal": 4055.3,
-    "harga_prediksi": 3237.34,
-    "return_prediksi_persen": -20.17,
-    "return_per_langkah_persen": -3.17,
+    "tanggal_acuan": "2026-12-11",
+    "tanggal_target": "2027-07-06",
+    "harga_awal": 3743.7,
+    "harga_prediksi": 3154.78,
+    "return_prediksi_persen": -15.73,
+    "return_per_langkah_persen": -2.42,
     "langkah_per_bulan": 21,
     "cpi_yoy_persen": 4.02
   },
   "series": [
     {
       "bulan_ke": 1,
-      "tanggal_acuan": "2026-11-06",
-      "tanggal_target": "2026-12-07",
-      "harga_awal": 4055.3,
-      "harga_prediksi": 3926.87,
-      "return_prediksi_persen": -3.17
+      "tanggal_acuan": "2026-12-11",
+      "tanggal_target": "2027-01-11",
+      "harga_awal": 3743.7,
+      "harga_prediksi": 3653.27,
+      "return_prediksi_persen": -2.42
     },
     {
       "bulan_ke": 2,
-      "tanggal_acuan": "2026-11-06",
-      "tanggal_target": "2027-01-05",
-      "harga_awal": 4055.3,
-      "harga_prediksi": 3802.51,
-      "return_prediksi_persen": -6.23
+      "tanggal_acuan": "2026-12-11",
+      "tanggal_target": "2027-02-09",
+      "harga_awal": 3743.7,
+      "harga_prediksi": 3565.03,
+      "return_prediksi_persen": -4.77
     },
     {
       "bulan_ke": 3,
-      "tanggal_acuan": "2026-11-06",
-      "tanggal_target": "2027-02-03",
-      "harga_awal": 4055.3,
-      "harga_prediksi": 3682.09,
-      "return_prediksi_persen": -9.2
+      "tanggal_acuan": "2026-12-11",
+      "tanggal_target": "2027-03-10",
+      "harga_awal": 3743.7,
+      "harga_prediksi": 3478.92,
+      "return_prediksi_persen": -7.07
     },
     {
       "bulan_ke": 4,
-      "tanggal_acuan": "2026-11-06",
-      "tanggal_target": "2027-03-04",
-      "harga_awal": 4055.3,
-      "harga_prediksi": 3565.48,
-      "return_prediksi_persen": -12.08
+      "tanggal_acuan": "2026-12-11",
+      "tanggal_target": "2027-04-08",
+      "harga_awal": 3743.7,
+      "harga_prediksi": 3394.89,
+      "return_prediksi_persen": -9.32
     },
     {
       "bulan_ke": 5,
-      "tanggal_acuan": "2026-11-06",
-      "tanggal_target": "2027-04-02",
-      "harga_awal": 4055.3,
-      "harga_prediksi": 3452.56,
-      "return_prediksi_persen": -14.86
+      "tanggal_acuan": "2026-12-11",
+      "tanggal_target": "2027-05-07",
+      "harga_awal": 3743.7,
+      "harga_prediksi": 3312.89,
+      "return_prediksi_persen": -11.51
     },
     {
       "bulan_ke": 6,
-      "tanggal_acuan": "2026-11-06",
-      "tanggal_target": "2027-05-03",
-      "harga_awal": 4055.3,
-      "harga_prediksi": 3343.22,
-      "return_prediksi_persen": -17.56
+      "tanggal_acuan": "2026-12-11",
+      "tanggal_target": "2027-06-07",
+      "harga_awal": 3743.7,
+      "harga_prediksi": 3232.87,
+      "return_prediksi_persen": -13.65
     },
     {
       "bulan_ke": 7,
-      "tanggal_acuan": "2026-11-06",
-      "tanggal_target": "2027-06-01",
-      "harga_awal": 4055.3,
-      "harga_prediksi": 3237.34,
-      "return_prediksi_persen": -20.17
+      "tanggal_acuan": "2026-12-11",
+      "tanggal_target": "2027-07-06",
+      "harga_awal": 3743.7,
+      "harga_prediksi": 3154.78,
+      "return_prediksi_persen": -15.73
     }
   ],
   "catatan": [

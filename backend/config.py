@@ -1,12 +1,41 @@
+import os
+from datetime import date
 from pathlib import Path
+
+import pandas as pd
 
 BASE_DIR = Path(__file__).resolve().parent
 
 DATA_DIR = BASE_DIR / "data"
 ARTIFACT_DIR = BASE_DIR / "artifacts"
+
+# Tanggal acuan untuk reproducibility laporan/skripsi. JANGAN diubah
+# kecuali lu paham efeknya ke walk-forward validation di model.py.
 ANCHOR_DATE = "2026-11-06"
 
+# Saat LIVE_MODE aktif (default), get_anchor_date() otomatis mengembalikan
+# tanggal baris terakhir CSV (atau hari ini kalau CSV kosong).
+# Untuk membekukan ke tanggal laporan (ANCHOR_DATE), set env var GV_LIVE=0.
+LIVE_MODE = os.getenv("GV_LIVE", "1") == "1"
+
 PRICE_PATH = DATA_DIR / "gold_historical_data.csv"
+
+
+def get_anchor_date() -> str:
+    """Tanggal cutoff dataset. Laporan (GV_LIVE=0): ANCHOR_DATE. Live: row terakhir CSV."""
+    if not LIVE_MODE:
+        return ANCHOR_DATE
+    try:
+        df = pd.read_csv(PRICE_PATH)
+        df.columns = [str(c).strip().lower() for c in df.columns]
+        last = pd.to_datetime(df["date"], errors="coerce").max()
+        if pd.isna(last):
+            raise ValueError("Kolom date kosong")
+        return last.strftime("%Y-%m-%d")
+    except Exception:
+        return date.today().isoformat()
+
+
 NEWS_PATH = DATA_DIR / "berita_ekonomi.csv"
 CPI_PATH = DATA_DIR / "cpi_raw.csv"
 # Arsip berita ekonomi dengan label sentimen (sampai Oktober 2026).
@@ -42,5 +71,3 @@ UJI_CUTOFFS = [
     "2025-09-01",
     "2025-10-01"
 ]
-# Tanggal acuan sesuai laporan: data dan keputusan berhenti di tanggal ini
-ANCHOR_DATE = "2026-11-06"

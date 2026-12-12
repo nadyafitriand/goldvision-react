@@ -75,10 +75,11 @@ def build_frame(prices, cpi):
                         right_on="release_date", direction="backward")
     return out.reset_index(drop=True)
 
-# Batasi data harga sampai ANCHOR_DATE, sesuai laporan
+# Batasi data harga sampai tanggal acuan (ANCHOR_DATE kalau mode laporan,
+# baris terakhir CSV kalau mode live via env var GV_LIVE=1).
 _load_prices_full = load_prices
 
 def load_prices(path=PRICE_PATH):
-    from config import ANCHOR_DATE
+    from config import get_anchor_date
     df = _load_prices_full(path)
-    return df[df["date"] <= pd.Timestamp(ANCHOR_DATE)].reset_index(drop=True)
+    return df[df["date"] <= pd.Timestamp(get_anchor_date())].reset_index(drop=True)

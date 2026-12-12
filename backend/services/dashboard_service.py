@@ -6,7 +6,7 @@ import numpy as np
 import pandas as pd
 
 from config import (ARTIFACT_DIR, HORIZON, METRICS_PATH, MODEL_PATH, NEWS_LIVE_PATH,
-                    NEWS_PATH, NEWS_RAW_PATH, SENT_WINDOW, SENTIMENT_PATH)
+                    NEWS_PATH, NEWS_RAW_PATH, PRICE_PATH, SENT_WINDOW, SENTIMENT_PATH)
 from models.model import train_all
 from processing.features import FEAT, build_frame, load_cpi, load_prices
 from services.recommendation import build_recommendation
@@ -14,8 +14,15 @@ from xgboost import XGBRegressor
 
 _lock = threading.Lock()
 _cache = {"frame": None, "model": None, "metrics": None, "sent": None,
-          "corpus": None}
+          "corpus": None, "price_mtime": None, "news_live_mtime": None}
 SENTIMENT_KEYS = ["positive", "neutral", "negative"]
+
+
+def _file_mtime(path):
+    try:
+        return path.stat().st_mtime if path.exists() else None
+    except OSError:
+        return None
 
 
 def _ensure_artifacts():
@@ -25,14 +32,17 @@ def _ensure_artifacts():
 
 def _frame_and_model():
     with _lock:
-        if _cache["frame"] is None:
+        price_mtime = _file_mtime(PRICE_PATH)
+        if _cache["frame"] is None or _cache["price_mtime"] != price_mtime:
             _ensure_artifacts()
             prices = load_prices()
             cpi = load_cpi()
             _cache["frame"] = build_frame(prices, cpi)
-            m = XGBRegressor()
-            m.load_model(str(MODEL_PATH))
-            _cache["model"] = m
+            _cache["price_mtime"] = price_mtime
+            if _cache["model"] is None:
+                m = XGBRegressor()
+                m.load_model(str(MODEL_PATH))
+                _cache["model"] = m
         return _cache["frame"], _cache["model"]
 
 
@@ -91,7 +101,8 @@ def load_news_corpus():
     Korpus ini hanya dipakai sebagai konteks sentimen (penahan sinyal 30 hari).
     Sentimen tidak pernah menjadi fitur model.
     """
-    if _cache["corpus"] is not None:
+    news_live_mtime = _file_mtime(NEWS_LIVE_PATH)
+    if _cache["corpus"] is not None and _cache["news_live_mtime"] == news_live_mtime:
         return _cache["corpus"]
 
     frames = []
@@ -146,6 +157,7 @@ def load_news_corpus():
     corpus = corpus.sort_values("date", ascending=False).reset_index(drop=True)
 
     _cache["corpus"] = corpus
+    _cache["news_live_mtime"] = news_live_mtime
     return corpus
 
 

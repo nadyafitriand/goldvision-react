@@ -119,19 +119,68 @@ def yahoo_daily_prices():
         ["date", "open", "high", "low", "close", "volume"]
     ]
 
-    # Data historis dan keputusan berhenti di tanggal acuan yang sama dengan
-    # dataset lokal dan artefak model. Baris setelah tanggal acuan
-    # diabaikan supaya penutupan terakhir selalu konsisten.
-    anchor = pd.Timestamp(ANCHOR_DATE)
-
-    raw = raw[raw["date"] <= anchor].reset_index(drop=True)
+    # Pada mode laporan (GV_LIVE=0), data historis berhenti di ANCHOR_DATE.
+    # Pada mode live (default), gunakan data Yahoo terbaru sampai hari ini.
+    from config import LIVE_MODE
+    if not LIVE_MODE:
+        anchor = pd.Timestamp(ANCHOR_DATE)
+        raw = raw[raw["date"] <= anchor].reset_index(drop=True)
 
     if len(raw) < 200:
+        cutoff = ANCHOR_DATE if not LIVE_MODE else "hari ini"
         raise ValueError(
-            f"Histori Yahoo sampai {ANCHOR_DATE} tidak cukup: {len(raw)} baris."
+            f"Histori Yahoo sampai {cutoff} tidak cukup: {len(raw)} baris."
         )
 
     return raw
+
+
+def _merge_prices_to_csv(fresh, path=PRICE_PATH):
+    """Gabungkan data harian Yahoo terbaru ke CSV lokal dengan format baku."""
+    out = fresh.copy()
+    out["Date"] = pd.to_datetime(out["date"]).dt.strftime("%Y-%m-%d")
+    out["Adj Close"] = out["close"]
+    out = out.rename(columns={
+        "close": "Close",
+        "high": "High",
+        "low": "Low",
+        "open": "Open",
+        "volume": "Volume",
+    })
+    keep = ["Date", "Adj Close", "Close", "High", "Low", "Open", "Volume"]
+    out = out[keep].copy()
+
+    if path.exists():
+        existing = pd.read_csv(path)
+        col_map = {str(c).strip().lower(): c for c in existing.columns}
+        if "date" in col_map:
+            existing = existing.rename(columns={
+                col_map.get("date", "Date"): "Date",
+                col_map.get("adj close", "Adj Close"): "Adj Close",
+                col_map.get("close", "Close"): "Close",
+                col_map.get("high", "High"): "High",
+                col_map.get("low", "Low"): "Low",
+                col_map.get("open", "Open"): "Open",
+                col_map.get("volume", "Volume"): "Volume",
+            })
+            if "Adj Close" not in existing.columns and "Close" in existing.columns:
+                existing["Adj Close"] = existing["Close"]
+            existing["Date"] = pd.to_datetime(existing["Date"], errors="coerce").dt.strftime("%Y-%m-%d")
+            existing = existing.dropna(subset=["Date"])
+            # Pertahankan histori lama sebelum rentang unduhan Yahoo dan timpa
+            # baris terbaru supaya penutupan hari berjalan selalu terbarui.
+            min_fresh = out["Date"].min()
+            older = existing[existing["Date"] < min_fresh]
+            for c in keep:
+                if c not in older.columns:
+                    older[c] = 0
+            out = pd.concat([older[keep], out], ignore_index=True)
+
+    out = out.drop_duplicates("Date", keep="last").sort_values("Date").reset_index(drop=True)
+    for col in ["Adj Close", "Close", "High", "Low", "Open"]:
+        out[col] = pd.to_numeric(out[col], errors="coerce").round(6)
+    out["Volume"] = pd.to_numeric(out["Volume"], errors="coerce").fillna(0).astype(int)
+    out.to_csv(path, index=False)
 
 
 
@@ -213,20 +262,35 @@ def get_intraday_quote():
 def refresh_model():
     """Siapkan model produksi dari dataset historis yang sama dengan artefak.
 
-    Dataset lokal (CSV Yahoo Finance) dipotong di ``ANCHOR_DATE`` oleh
-    ``processing.features.load_prices``, sehingga baris terakhir selalu sama
-    dengan data historis yang dipakai grafik, artefak ``metrics.json``, dan
-    keputusan BUY/HOLD/SELL. Data Yahoo yang diunduh ulang hanya dipakai
-    bila dataset lokal tidak tersedia.
+    Dataset lokal (CSV Yahoo Finance) dipotong di tanggal acuan oleh
+    ``processing.features.load_prices``. Mode laporan memakai ``ANCHOR_DATE``
+    tetap; mode live (env ``GV_LIVE=1``) memakai baris terakhir CSV dan
+    otomatis menarik data baru dari Yahoo Finance kalau CSV lebih lama
+    dari 1 hari perdagangan.
     """
 
     yahoo_error = None
 
+    # Mode live: tarik data terbaru dari Yahoo Finance dan gabungkan ke CSV
+    # lokal tanpa memotong ke tanggal CSV lama.
+    try:
+        from config import LIVE_MODE, get_anchor_date
+        if LIVE_MODE:
+            fresh = yahoo_daily_prices()
+            if fresh is not None and len(fresh) >= 200:
+                csv_last = pd.Timestamp(get_anchor_date()) if PRICE_PATH.exists() else None
+                yahoo_last = fresh["date"].max()
+                if csv_last is None or yahoo_last >= csv_last:
+                    _merge_prices_to_csv(fresh, PRICE_PATH)
+    except Exception as exc:
+        yahoo_error = f"live refresh: {exc}"
+
     try:
         prices = load_prices(PRICE_PATH)
+        last_date_str = prices["date"].max().strftime("%Y-%m-%d")
         source = (
             "Yahoo Finance GC=F "
-            f"(historis lokal s.d. {ANCHOR_DATE})"
+            f"(historis lokal s.d. {last_date_str})"
         )
     except Exception as exc:
 
@@ -239,9 +303,10 @@ def refresh_model():
     if prices is None or len(prices) < 200:
         try:
             prices = yahoo_daily_prices()
+            last_date_str = prices["date"].max().strftime("%Y-%m-%d")
             source = (
                 "Yahoo Finance GC=F "
-                f"(unduhan s.d. {ANCHOR_DATE})"
+                f"(unduhan s.d. {last_date_str})"
             )
         except Exception as exc:
             raise ValueError(

@@ -2,18 +2,18 @@
   "data_status": "ready",
   "messages": [],
   "price": {
-    "date": "2026-11-06",
-    "close": 4055.3,
-    "change_1d_percent": -1.41,
-    "data_rows": 1258
+    "date": "2026-12-11",
+    "close": 3743.7,
+    "change_1d_percent": -0.06,
+    "data_rows": 1282
   },
   "prediction": {
-    "as_of_date": "2026-11-06",
-    "target_date": "2026-12-07",
+    "as_of_date": "2026-12-11",
+    "target_date": "2027-01-11",
     "horizon_trading_days": 21,
-    "current_price": 4055.3,
-    "predicted_price": 3926.87,
-    "predicted_change_percent": -3.17
+    "current_price": 3743.7,
+    "predicted_price": 3854.83,
+    "predicted_change_percent": 2.97
   },
   "sentiment": {
     "total": 965,
@@ -29,21 +29,21 @@
     },
     "window_30_hari": {
       "jendela_hari": 30,
-      "tanggal_acuan": "2026-11-06",
-      "mulai": "2026-10-07",
-      "selesai": "2026-11-05",
-      "total": 275,
+      "tanggal_acuan": "2026-12-11",
+      "mulai": "2026-11-11",
+      "selesai": "2026-12-10",
+      "total": 229,
       "counts": {
-        "positive": 148,
-        "neutral": 24,
-        "negative": 103
+        "positive": 50,
+        "neutral": 70,
+        "negative": 109
       },
       "percent": {
-        "positive": 53.8,
-        "neutral": 8.7,
-        "negative": 37.5
+        "positive": 21.8,
+        "neutral": 30.6,
+        "negative": 47.6
       },
-      "data_terakhir": "2026-10-11"
+      "data_terakhir": "2026-11-13"
     },
     "periode": "2022-01-13 s.d. 2025-12-30"
   },
@@ -55,11 +55,10 @@
     "cpi_yoy_percent": 4.02
   },
   "recommendation": {
-    "signal": "HOLD",
+    "signal": "BUY",
     "reasons": [
-      "Perkiraan perubahan harga 21 hari perdagangan -3.17% dibandingkan ambang ±2% memberi sinyal dasar HOLD.",
-      "Sentimen 30 hari sebelum tanggal acuan (2026-10-07 s.d. 2026-11-05): 275 berita (positif 53.8% / netral 8.7% / negatif 37.5%).",
-      "SELL ditahan karena proporsi berita positif 30 hari mencapai 50%."
+      "Perkiraan perubahan harga 21 hari perdagangan +2.97% dibandingkan ambang ±2% memberi sinyal dasar BUY.",
+      "Sentimen 30 hari sebelum tanggal acuan (2026-11-11 s.d. 2026-12-10): 229 berita (positif 21.8% / netral 30.6% / negatif 47.6%)."
     ],
     "rule_based": true,
     "rules": {
@@ -69,21 +68,21 @@
     },
     "sentiment_window": {
       "jendela_hari": 30,
-      "tanggal_acuan": "2026-11-06",
-      "mulai": "2026-10-07",
-      "selesai": "2026-11-05",
-      "total": 275,
+      "tanggal_acuan": "2026-12-11",
+      "mulai": "2026-11-11",
+      "selesai": "2026-12-10",
+      "total": 229,
       "counts": {
-        "positive": 148,
-        "neutral": 24,
-        "negative": 103
+        "positive": 50,
+        "neutral": 70,
+        "negative": 109
       },
       "percent": {
-        "positive": 53.8,
-        "neutral": 8.7,
-        "negative": 37.5
+        "positive": 21.8,
+        "neutral": 30.6,
+        "negative": 47.6
       },
-      "data_terakhir": "2026-10-11"
+      "data_terakhir": "2026-11-13"
     },
     "disclaimer": "Indikasi berbasis aturan penelitian, bukan jaminan keuntungan atau nasihat investasi."
   },
